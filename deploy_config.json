@@ -1,0 +1,38 @@
+{
+  "backbone": "resnet50",
+  "img_size": 224,
+  "classes": [
+    "akiec",
+    "bcc",
+    "bkl",
+    "df",
+    "mel",
+    "nv",
+    "vasc"
+  ],
+  "label_names": {
+    "akiec": "Keratose actinique",
+    "bcc": "Carcinome basocellulaire",
+    "bkl": "Keratose benigne",
+    "df": "Dermatofibrome",
+    "mel": "Melanome",
+    "nv": "Naevi melanocytaires",
+    "vasc": "Lesion vasculaire"
+  },
+  "mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "temperature": 1.4435029029846191,
+  "mel_index": 4,
+  "mel_threshold": 0.163,
+  "abstain_threshold": 0.6,
+  "use_tta": true,
+  "domain_note": "Modele entraine sur images DERMOSCOPIQUES (HAM10000). Sur photos de smartphone brutes, fiabilite reduite : prevoir un dermatoscope clip-on ou un reentrainement (PAD-UFES-20)."
+}
